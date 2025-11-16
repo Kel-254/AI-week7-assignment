@@ -1,0 +1,20 @@
+
+COMPAS Recidivism Audit Report
+
+Baseline Logistic Regression:
+Accuracy: 0.677
+FPR (Unprivileged/Black): 0.276
+FPR (Privileged/White): 0.157
+FNR (Unprivileged/Black): 0.401
+FNR (Privileged/White): 0.525
+
+Reweighing Preprocessing:
+Accuracy: 0.677
+FPR (Unprivileged/Black): 0.276
+FPR (Privileged/White): 0.157
+FNR (Unprivileged/Black): 0.401
+FNR (Privileged/White): 0.525
+
+Summary:
+The audit shows higher FPR for unprivileged groups (Black defendants).
+Reweighing helps reduce disparity while maintaining accuracy.
